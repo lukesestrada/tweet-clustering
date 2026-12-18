@@ -1,0 +1,138 @@
+{
+  "n": 60,
+  "embedder": "local/sentence-transformers/all-MiniLM-L6-v2",
+  "representations": {
+    "embedding": {
+      "at_k3": {
+        "ari": 0.5224096796182686,
+        "nmi": 0.5551340253453495
+      },
+      "auto_k": 2,
+      "at_auto_k": {
+        "ari": 0.17988552739165986,
+        "nmi": 0.34529413531268616
+      },
+      "sweep": [
+        {
+          "k": 2,
+          "inertia": 35.3721,
+          "silhouette": 0.1579
+        },
+        {
+          "k": 3,
+          "inertia": 33.5798,
+          "silhouette": 0.12
+        },
+        {
+          "k": 4,
+          "inertia": 32.1206,
+          "silhouette": 0.1222
+        },
+        {
+          "k": 5,
+          "inertia": 31.2781,
+          "silhouette": 0.1082
+        },
+        {
+          "k": 6,
+          "inertia": 30.4178,
+          "silhouette": 0.111
+        },
+        {
+          "k": 7,
+          "inertia": 29.1315,
+          "silhouette": 0.1079
+        },
+        {
+          "k": 8,
+          "inertia": 28.766,
+          "silhouette": 0.083
+        },
+        {
+          "k": 9,
+          "inertia": 27.9081,
+          "silhouette": 0.0852
+        },
+        {
+          "k": 10,
+          "inertia": 27.0633,
+          "silhouette": 0.0948
+        }
+      ],
+      "placebo": {
+        "observed": 0.15792441368103027,
+        "observed_k": 2,
+        "null_mean": 0.13328285033654685,
+        "null_q95": 0.1647717624902725,
+        "p_value": 0.14,
+        "n_null": 99
+      }
+    },
+    "tfidf": {
+      "at_k3": {
+        "ari": 0.09865635928584576,
+        "nmi": 0.15765685854431863
+      },
+      "auto_k": 10,
+      "at_auto_k": {
+        "ari": 0.07369432874078821,
+        "nmi": 0.25749776953169695
+      },
+      "sweep": [
+        {
+          "k": 2,
+          "inertia": 56.4163,
+          "silhouette": 0.0091
+        },
+        {
+          "k": 3,
+          "inertia": 54.9213,
+          "silhouette": 0.0176
+        },
+        {
+          "k": 4,
+          "inertia": 53.8499,
+          "silhouette": 0.012
+        },
+        {
+          "k": 5,
+          "inertia": 52.3932,
+          "silhouette": 0.0222
+        },
+        {
+          "k": 6,
+          "inertia": 51.049,
+          "silhouette": 0.0255
+        },
+        {
+          "k": 7,
+          "inertia": 50.1607,
+          "silhouette": 0.0203
+        },
+        {
+          "k": 8,
+          "inertia": 48.8658,
+          "silhouette": 0.0299
+        },
+        {
+          "k": 9,
+          "inertia": 47.8422,
+          "silhouette": 0.022
+        },
+        {
+          "k": 10,
+          "inertia": 46.4356,
+          "silhouette": 0.0305
+        }
+      ],
+      "placebo": {
+        "observed": 0.02549496479332447,
+        "observed_k": 6,
+        "null_mean": 0.059133594949739146,
+        "null_q95": 0.06940440163016319,
+        "p_value": 1.0,
+        "n_null": 99
+      }
+    }
+  }
+}

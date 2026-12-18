@@ -1,0 +1,336 @@
+{
+  "embedder": "local/sentence-transformers/all-MiniLM-L6-v2",
+  "alpha_per_test": 0.0125,
+  "topics": {
+    "iran election": {
+      "pattern": "(?i)\\b(iran\\s*election|election\\s*in\\s*iran|presidential\\s*election\\s*in\\s*iran|vote\\s*in\\s*iran|iranian\\s*presidency|iranian\\s*voting|election\\s*result\\s*in\\s*iran|iran\\s*vote\\s*count|iran\\s*ballot\\s*count|iran\\s*political\\s*race)\\b",
+      "n": 510,
+      "eval_set_hash": "79f21354b2425741",
+      "positive_share": 0.1568627450980392,
+      "embedding": {
+        "k": 8,
+        "placebo": {
+          "observed": 0.07753036916255951,
+          "observed_k": 8,
+          "null_mean": 0.06619278695246186,
+          "null_q95": 0.07225018888711929,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.4268905299935831,
+          "sd": 0.09620295616732336,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.2572953520596103,
+          "sd": 0.07655728075605563,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.10916641103031603,
+          "sd": 0.03971438434697374,
+          "n": 20
+        },
+        "sentiment_nmi": 0.08497671913888383,
+        "cluster_sizes": [
+          9,
+          64,
+          32,
+          97,
+          73,
+          68,
+          7,
+          160
+        ],
+        "split_half_beats_placebo": true
+      },
+      "tfidf": {
+        "k": 10,
+        "placebo": {
+          "observed": 0.0955597534775734,
+          "observed_k": 10,
+          "null_mean": 0.04720383299270062,
+          "null_q95": 0.051968447491526605,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.3472975935435598,
+          "sd": 0.0513646091168388,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.2753162963558143,
+          "sd": 0.06920308077074112,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.06403146012363106,
+          "sd": 0.03210014187252594,
+          "n": 20
+        },
+        "sentiment_nmi": 0.04620415175199634,
+        "cluster_sizes": [
+          37,
+          33,
+          106,
+          32,
+          48,
+          155,
+          56,
+          20,
+          14,
+          9
+        ],
+        "split_half_beats_placebo": true
+      },
+      "seconds": 51.9
+    },
+    "financial crisis": {
+      "pattern": "(?i)\\b(financial\\s?crises?|economic\\s?meltdown|stock\\s?market\\s?crash|bank\\s?collapse|housing\\s?bubble|credit\\s?crunch|recession)\\b",
+      "n": 266,
+      "eval_set_hash": "1f7aba072732f98a",
+      "positive_share": 0.37969924812030076,
+      "embedding": {
+        "k": 2,
+        "placebo": {
+          "observed": 0.11219316720962524,
+          "observed_k": 2,
+          "null_mean": 0.08139001683454321,
+          "null_q95": 0.09716225191950797,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.6728907043605605,
+          "sd": 0.13190816519881357,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.3938355553181712,
+          "sd": 0.1787547179401986,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.2898781020655722,
+          "sd": 0.15858948125909067,
+          "n": 20
+        },
+        "sentiment_nmi": 0.0003472899270524336,
+        "cluster_sizes": [
+          93,
+          173
+        ],
+        "split_half_beats_placebo": false
+      },
+      "tfidf": {
+        "k": 9,
+        "placebo": {
+          "observed": 0.07553371787071228,
+          "observed_k": 9,
+          "null_mean": 0.0482611900026148,
+          "null_q95": 0.05479633808135986,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.3894976397666797,
+          "sd": 0.10196807407002133,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.2647032850231138,
+          "sd": 0.15543333055233796,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.04263672673732466,
+          "sd": 0.03926127096388641,
+          "n": 20
+        },
+        "sentiment_nmi": 0.022707215870300976,
+        "cluster_sizes": [
+          138,
+          18,
+          17,
+          22,
+          10,
+          23,
+          17,
+          10,
+          11
+        ],
+        "split_half_beats_placebo": true
+      },
+      "seconds": 38.7
+    },
+    "obama": {
+      "pattern": "(?i)\\b(obama|obamas|barrackobama|barackobamas|potus|presidentobama|barack|obamaday|obamamania|obamalove)\\b",
+      "n": 473,
+      "eval_set_hash": "e62b6ddd1b207e5e",
+      "positive_share": 0.6131078224101479,
+      "embedding": {
+        "k": 3,
+        "placebo": {
+          "observed": 0.05130694434046745,
+          "observed_k": 3,
+          "null_mean": 0.05484971027783673,
+          "null_q95": 0.06006217487156391,
+          "p_value": 0.89,
+          "n_null": 99,
+          "passes": false
+        },
+        "bootstrap_stability": {
+          "mean": 0.8065294175242791,
+          "sd": 0.04448242079561046,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.4970731227678374,
+          "sd": 0.14445261177177693,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.23461788793009425,
+          "sd": 0.05115548770383838,
+          "n": 20
+        },
+        "sentiment_nmi": 0.04178363498562884,
+        "cluster_sizes": [
+          118,
+          168,
+          187
+        ],
+        "split_half_beats_placebo": true
+      },
+      "tfidf": {
+        "k": 10,
+        "placebo": {
+          "observed": 0.08762434870004654,
+          "observed_k": 10,
+          "null_mean": 0.040940077881319356,
+          "null_q95": 0.04495488330721855,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.3611641962591682,
+          "sd": 0.06849675737262133,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.20576176930043538,
+          "sd": 0.11476105253883652,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.0347014324468134,
+          "sd": 0.02101153266974683,
+          "n": 20
+        },
+        "sentiment_nmi": 0.0057240651147133365,
+        "cluster_sizes": [
+          38,
+          57,
+          38,
+          20,
+          40,
+          165,
+          14,
+          21,
+          35,
+          45
+        ],
+        "split_half_beats_placebo": true
+      },
+      "seconds": 63.6
+    },
+    "soccer": {
+      "pattern": "(?i)\\b(soccer|footy|football|futbol|soccerball|f\u00fatbol|soccer game|soccer match|soccer season|soccer team|soccer player)\\b",
+      "n": 2173,
+      "eval_set_hash": "f7e7b78bf1562dc1",
+      "positive_share": 0.4583525080533824,
+      "embedding": {
+        "k": 2,
+        "placebo": {
+          "observed": 0.06065966188907623,
+          "observed_k": 2,
+          "null_mean": 0.05465599759058519,
+          "null_q95": 0.0580932542681694,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.9553749720936459,
+          "sd": 0.029395777628595635,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.845629287588283,
+          "sd": 0.10169888531711808,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.19253653958545008,
+          "sd": 0.15032539445937143,
+          "n": 20
+        },
+        "sentiment_nmi": 1.3311468006812534e-07,
+        "cluster_sizes": [
+          990,
+          1183
+        ],
+        "split_half_beats_placebo": true
+      },
+      "tfidf": {
+        "k": 10,
+        "placebo": {
+          "observed": 0.10664989054203033,
+          "observed_k": 10,
+          "null_mean": 0.058272536129060415,
+          "null_q95": 0.06120457015931606,
+          "p_value": 0.01,
+          "n_null": 99,
+          "passes": true
+        },
+        "bootstrap_stability": {
+          "mean": 0.49111424377558316,
+          "sd": 0.07360088411858713,
+          "n": 20
+        },
+        "split_half": {
+          "mean": 0.4769694874528733,
+          "sd": 0.07163956214623078,
+          "n": 20
+        },
+        "split_half_placebo": {
+          "mean": 0.1361970131415489,
+          "sd": 0.016792578679399175,
+          "n": 20
+        },
+        "sentiment_nmi": 0.0029518850735573733,
+        "cluster_sizes": [
+          165,
+          211,
+          194,
+          490,
+          84,
+          594,
+          102,
+          96,
+          96,
+          141
+        ],
+        "split_half_beats_placebo": true
+      },
+      "seconds": 308.9
+    }
+  }
+}

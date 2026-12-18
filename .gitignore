@@ -33,3 +33,7 @@ data/processed/*
 .DS_Store
 .vscode/
 .idea/
+
+# Embedding cache and ad-hoc run outputs (evals in reports/evals are committed)
+data/cache/
+reports/runs/

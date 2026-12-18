@@ -1,13 +1,32 @@
 [project]
 name = "tweet-clustering"
 version = "0.1.0"
-description = "Clustering tweets by topic."
+description = "Find and summarise sub-conversations in tweets about a topic: embeddings + k-means + LLM summaries, with placebo-controlled evals."
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.73.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+tweet-clustering = "tweet_clustering.cli:main"
+
+[project.optional-dependencies]
+local = [
+    "sentence-transformers>=6.3.0",
+]
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
     "pytest>=8",
     "ruff>=0.6",
 ]
@@ -25,6 +44,9 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*" = ["E402", "E501", "E702", "B905"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
